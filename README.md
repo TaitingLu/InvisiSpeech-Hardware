@@ -8,12 +8,12 @@ InvisiSpeech is a wireless intraoral interface for silent speech. A tooth-couple
 
 ## Contents
 
-| Directory | Intended files |
+| Directory | Files |
 | --- | --- |
 | [`pcb/`](pcb/) | Flexible PCB project, schematic, bill of materials, and fabrication outputs |
 | [`brace/`](brace/) | Dental brace CAD and 3D-print exports |
 
-The PCB and brace design files are pending upload.
+The PCB design files are available in [`pcb/`](pcb/). The brace design files are pending upload.
 
 ## Hardware Setup
 
