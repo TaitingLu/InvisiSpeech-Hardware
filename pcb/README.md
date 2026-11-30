@@ -4,8 +4,8 @@ Design files for the InvisiSpeech flexible PCB, a 4-layer board with a 20.18 mm 
 
 | File | Description |
 | --- | --- |
-| [`mouthio.sch`](mouthio.sch) | EAGLE schematic |
-| [`mouthio.brd`](mouthio.brd) | EAGLE board layout |
+| [`invisispeech.sch`](invisispeech.sch) | EAGLE schematic |
+| [`invisispeech.brd`](invisispeech.brd) | EAGLE board layout |
 | [`bom_output.csv`](bom_output.csv) | Bill of materials |
 | [`gerber.zip`](gerber.zip) | Gerber and drill files for fabrication |
 
